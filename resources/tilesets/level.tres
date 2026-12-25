@@ -2230,6 +2230,7 @@ texture = ExtResource("1_lwks1")
 19:51/0 = 0
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xww2a"]
+resource_name = "buildings"
 texture = ExtResource("2_ohrjv")
 17:0/0 = 0
 51:0/0 = 0
@@ -5466,6 +5467,23 @@ texture = ExtResource("2_ohrjv")
 26:67/0 = 0
 27:67/0 = 0
 
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lwks1"]
+resource_name = "border_trees"
+texture = ExtResource("1_lwks1")
+0:3/size_in_atlas = Vector2i(2, 3)
+0:3/0 = 0
+0:3/0/texture_origin = Vector2i(8, 16)
+2:3/size_in_atlas = Vector2i(2, 3)
+2:3/0 = 0
+2:3/0/texture_origin = Vector2i(8, 16)
+4:3/size_in_atlas = Vector2i(2, 3)
+4:3/0 = 0
+4:3/0/texture_origin = Vector2i(8, 16)
+6:3/size_in_atlas = Vector2i(2, 3)
+6:3/0 = 0
+6:3/0/texture_origin = Vector2i(8, 16)
+
 [resource]
 sources/0 = SubResource("TileSetAtlasSource_br5dt")
 sources/1 = SubResource("TileSetAtlasSource_xww2a")
+sources/2 = SubResource("TileSetAtlasSource_lwks1")
